@@ -1,0 +1,31 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "ダイキン 空気清浄機",
+        "data": {
+          "host": "空気清浄機の LAN のアドレス",
+          "client_id": "クライアント ID",
+          "client_secret": "クライアントシークレット",
+          "refresh_token": "リフレッシュトークン",
+          "terminalid": "端末 ID",
+          "port": "ポート"
+        }
+      },
+      "reauth_confirm": {
+        "title": "ダイキン 空気清浄機",
+        "data": {
+          "refresh_token": "リフレッシュトークン"
+        }
+      }
+    },
+    "error": {
+      "invalid_auth": "リフレッシュトークンが受け付けられませんでした。",
+      "cannot_connect": "ダイキンのクラウドにつながりませんでした。"
+    },
+    "abort": {
+      "already_configured": "この空気清浄機はもう設定されています。",
+      "reauth_successful": "リフレッシュトークンを更新しました。"
+    }
+  }
+}

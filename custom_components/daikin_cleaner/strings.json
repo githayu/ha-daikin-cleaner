@@ -1,0 +1,31 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Daikin air purifier",
+        "data": {
+          "host": "LAN address of the purifier",
+          "client_id": "Client ID",
+          "client_secret": "Client secret",
+          "refresh_token": "Refresh token",
+          "terminalid": "Terminal ID",
+          "port": "Port"
+        }
+      },
+      "reauth_confirm": {
+        "title": "Daikin air purifier",
+        "data": {
+          "refresh_token": "Refresh token"
+        }
+      }
+    },
+    "error": {
+      "invalid_auth": "The refresh token was rejected.",
+      "cannot_connect": "Could not reach the Daikin cloud."
+    },
+    "abort": {
+      "already_configured": "This purifier is already set up.",
+      "reauth_successful": "The refresh token was updated."
+    }
+  }
+}

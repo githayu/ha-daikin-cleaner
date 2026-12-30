@@ -1,0 +1,11 @@
+{
+  "domain": "daikin_cleaner",
+  "name": "Daikin Cleaner (MCK70Y)",
+  "codeowners": ["@githayu"],
+  "config_flow": true,
+  "documentation": "https://github.com/githayu/ha-daikin-cleaner",
+  "iot_class": "cloud_polling",
+  "issue_tracker": "https://github.com/githayu/ha-daikin-cleaner/issues",
+  "requirements": [],
+  "version": "0.1.0"
+}
